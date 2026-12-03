@@ -3,8 +3,8 @@ permalink: /
 title: "Daniele Potertì"
 layout: circuits
 hero: "Daniele Potertì"
-photo: /images/daniele-singapore.jpg
-photo_alt: "Daniele in front of Marina Bay Sands, Singapore"
+photo: /images/daniele-ntu.jpg
+photo_alt: "Daniele Potertì at NTU Singapore"
 sections: [news, selected]
 margin_art: true  # side animations: home page only
 redirect_from: 
